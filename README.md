@@ -12,4 +12,4 @@ SQLite is created in `data/bot.sqlite3`; back it up regularly. Prefix defaults t
 Voice: `.setupvoice`, `.vlock`, `.vunlock`, `.limit`, `.rename`, `.vckick`, `.vtransfer`.
 Moderation: `.kick`, `.ban`, `.softban`, `.unban`, `.timeout`, `.untimeout`, `.r`, `.rr`, `.purge`, `.nick`, `.slowmode`, `.lock`, `.unlock`, `.warn`, `.warnings`, `.clearwarnings`.
 
-Never commit `.env`; reset any exposed token. Grant only required Discord permissions and keep the bot role above managed roles.
+Never share your `.env`; reset any exposed token. Grant only required Discord permissions and keep the bot role above managed roles.
